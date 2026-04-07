@@ -10,7 +10,7 @@ const CardOne = () => {
 
     const animateText = title.split("").map((word,index)=>{
         return (
-            <motion.span key={index} className='inline-block mr-1' initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{duration:2,ease:"easeOut",delay:index*0.05}}>
+            <motion.span key={index} className='inline-block mr-[1.1px] md:mr-1' initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{duration:2,ease:"easeOut",delay:index*0.05}}>
                 {word}
             </motion.span>
         )
@@ -33,20 +33,20 @@ const CardOne = () => {
     })
 
     return (
-        <div className='p-10 relative'>
+        <div className='p-4 md:p-10 relative'>
             <motion.img initial={{y:-350}} whileInView={{y:0}} transition={{duration:1.5,ease:"easeOut",delay:0.2}}
-            src={bg.src} alt='bg' className='object-cover absolute -top-20 left-0 w-full object-top opacity-15 z-0' />
-            <div className='grid grid-cols-3 gap-10 relative z-20'>
-                <div className='flex flex-col gap-4 col-span-2 p-5'>
-                    <h2 className='p-1 px-7 bg-green-100 text-green-950 font-light tracking-widest text-lg w-fit uppercase rounded-full'>About Our Agriculture</h2>
-                    <h1 className='text-3xl font-extrabold text-green-900 text-justify'>{animateText}</h1>
-                    <p className='text-sm text-justify text-gray-500'>{animatePara}</p>
-                    <p className='text-sm text-justify text-gray-500'>{animatePara2}</p>
+            src={bg.src} alt='bg' className='object-cover absolute -top-20 left-0 w-full h-full md:h-[600px] object-top opacity-15 z-0' />
+            <div className='grid grid-cols-1 md:grid-cols-3 items-center justify-center md:gap-10 relative z-20'>
+                <div className='flex flex-col gap-4 col-span-2 p-2 md:p-5'>
+                    <h2 className='p-1 px-3 md:px-7 bg-green-100 text-green-950 font-light tracking-widest text-sm md:text-lg w-fit uppercase rounded-full'>About Our Agriculture</h2>
+                    <h1 className='text-xl md:text-3xl font-extrabold text-green-900 text-justify'>{animateText}</h1>
+                    <p className='text-xs md:text-sm text-gray-500'>{animatePara}</p>
+                    <p className='text-xs md:text-sm text-gray-500'>{animatePara2}</p>
                 </div>
-                <div className='flex flex-col gap-4'>
+                <div className='flex flex-col md:p-4 gap-4'>
                     <motion.div initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{duration:2,ease:"easeOut",delay:0.5}} className='p-5 bg-green-800 rounded-3xl text-white uppercase flex flex-col items-center justify-center text-center'>
-                        <h1 className='text-5xl font-semibold'>5000+</h1>
-                        <h2 className='text-xl'>Loyal Customers</h2>
+                        <h1 className='text-2xl md:text-5xl font-semibold'>5000+</h1>
+                        <h2 className='text-lg md:text-xl'>Loyal Customers</h2>
                     </motion.div>
                     <div>
                         <motion.img initial={{width:0}} whileInView={{width:400}} viewport={{once:true}} transition={{duration:2.5,ease:"easeOut",delay:0.5}}

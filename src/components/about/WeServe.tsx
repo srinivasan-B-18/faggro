@@ -18,7 +18,7 @@ const WeServe = () => {
   return (
     <div className='p-10'>
         <h1 className='text-3xl text-center uppercase font-semibold text-green-800 mb-5'>WE SERVE</h1>
-        <div className='grid grid-cols-3 gap-5'>
+        <div className='grid grid-cols-2 md:grid-cols-3 gap-5'>
             {
                 city.map((city,i)=>{
                     return(

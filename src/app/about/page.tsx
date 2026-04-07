@@ -13,7 +13,7 @@ const page = () => {
       <CardOne/>
       <OurHistory/>
       <OurVision/>
-      <OurMission/>
+      {/* <OurMission/> */}
       <OurCustomers/>
       <WeServe/>
       <NewsLetter/>

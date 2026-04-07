@@ -33,7 +33,6 @@ const OurHistory = () => {
 
       <Image src={tomato} alt="tomato" width={500} height={500} className="absolute opacity-30 top-50 right-30 z-10"/>
 
-      {/* Heading */}
       <div className="max-w-3xl mb-16">
         <h2 className="text-sm tracking-[0.3em] text-green-600 uppercase">
           Our History
@@ -43,10 +42,8 @@ const OurHistory = () => {
         </h1>
       </div>
 
-      {/* Timeline */}
       <div className="relative">
 
-        {/* Vertical Line */}
         <div className="absolute left-5 top-0 w-[2px] h-full bg-linear-to-b from-green-200 via-green-400 to-green-200"></div>
 
         <div className="flex flex-col gap-14">
@@ -59,12 +56,10 @@ const OurHistory = () => {
               className="relative pl-16"
             >
 
-              {/* Dot */}
               <div className="absolute left-0 top-2 w-10 h-10 flex items-center justify-center">
                 <div className="w-4 h-4 bg-green-600 rounded-full shadow-[0_0_15px_rgba(34,197,94,0.6)]"></div>
               </div>
 
-              {/* Card */}
               <motion.div
                 whileHover={{
                   y: -6,

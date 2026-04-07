@@ -17,8 +17,8 @@ const ContactForm = () => {
                         <input type="text" placeholder='Subject' className='border border-green-100 outline-none rounded-md p-2'/>
                     </div>
                     <textarea placeholder='Message' className='border border-green-100 outline-none rounded-md p-2'></textarea>
-                    <div className='flex justify-between'>
-                        <p className='text-xl flex items-center gap-2 font-semibold'><Image src={"/rice-plant-2.png"} width={60} height={60} alt='Purity In Every Grain'/>Purity In Every Grain</p>
+                    <div className='flex flex-col md:flex-row justify-between'>
+                        <p className='md:text-xl flex items-center gap-2 font-semibold mb-5 md:mb-0'><Image src={"/rice-plant-2.png"} width={60} height={60} alt='Purity In Every Grain'/>Purity In Every Grain</p>
                         <button type='submit' className='bg-green-100 w-40 text-green-900 rounded-md p-2'>Send</button>
                     </div>
                 </form>

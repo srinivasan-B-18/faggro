@@ -7,7 +7,7 @@ const page = () => {
   return (
     <div className='p-10'>
         <Categorys/>
-        <div >
+        <div>
             <ProductCard/>
         </div>
         <NewsLitter/>

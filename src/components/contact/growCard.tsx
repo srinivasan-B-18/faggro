@@ -7,7 +7,7 @@ const growCard = () => {
         <div className='bg-green-900 p-10 rounded-lg my-30 flex flex-col gap-5'>
         <h2 className='text-2xl font-bold text-white'>Ready to Grow With Faggro®?</h2>
         <p className='text-lg text-white'>Join India&apos;s most trusted agri-commerce ecosystem. Empower your business with transparency, speed, and growth.</p>
-        <div className='flex gap-5 mt-5'>
+        <div className='flex flex-col md:flex-row gap-5 mt-5'>
             <button className='bg-green-700 text-white px-5 py-2 rounded-lg'>Register Now</button>
             <button className='bg-green-700 text-white px-5 py-2 rounded-lg'>Explore App</button>
             <button className='bg-green-700 text-white px-5 py-2 rounded-lg'>Partner With Us</button>

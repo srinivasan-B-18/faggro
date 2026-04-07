@@ -40,7 +40,7 @@ const CartItem = () => {
     ]
 
     return (
-        <div className='grid grid-cols-2 gap-10'>
+        <div className='grid grid-cols-1 md:grid-cols-2 gap-10'>
             {cartList.map((item) => (
                 <div key={item.id} className='flex items-center w-[300px] gap-2 p-3 rounded-lg border border-gray-200 shadow-sm relative'>
                     <div className='p-2 rounded-xl'>

@@ -65,7 +65,7 @@ const AssureCard = () => {
     ]
 
   return (
-    <div className='grid grid-cols-3 gap-5 mt-10 mb-40'>
+    <div className='grid grid-cols-1 md:grid-cols-3 gap-5 mt-10 mb-40'>
         {product.map((item) => (
             <div key={item.id} className='border border-gray-200 rounded-lg p-4 grid grid-cols-2 gap-5'>
                 <div>

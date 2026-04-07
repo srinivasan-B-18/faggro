@@ -69,7 +69,7 @@ const Categorys = () => {
   return (
     <div>
         <h1 className='text-2xl font-bold mb-5 tracking-widest text-green-900'>Categorys</h1>
-        <div className='grid grid-cols-5 gap-5'>
+        <div className='grid grid-cols-3 md:grid-cols-5 md:gap-5'>
             {category.map((item)=>(  
                 <div key={item.id} className='flex flex-col gap-2 items-center p-2'>
                     <Image width={50} height={50} className='rounded-full' src={item.image} alt={item.name} />

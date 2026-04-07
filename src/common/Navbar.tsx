@@ -48,12 +48,12 @@ const Navbar = () => {
         </div>
 
         <ul className='flex flex-col gap-6'>
-          <Link href='/'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Home</li></Link>
-          <Link href='/about'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>About</li></Link>
-          <Link href='/assure'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Assure</li></Link>
-          <Link href='/trade'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Trade</li></Link>
-          <Link href='/contact'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><Phone/> Contact</li></Link>
-          <Link href='/cart'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><ShoppingBag/> Cart</li></Link>
+          <Link onClick={() => setOpen(false)} href='/'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Home</li></Link>
+          <Link onClick={() => setOpen(false)} href='/about'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>About</li></Link>
+          <Link onClick={() => setOpen(false)} href='/assure'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Assure</li></Link>
+          <Link onClick={() => setOpen(false)} href='/trade'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Trade</li></Link>
+          <Link onClick={() => setOpen(false)} href='/contact'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><Phone/> Contact</li></Link>
+          <Link onClick={() => setOpen(false)} href='/cart'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><ShoppingBag/> Cart</li></Link>
         </ul>
       </div>
     </div>

@@ -7,7 +7,7 @@ import { SiFresh } from 'react-icons/si'
 const page = () => {
   return (
     <div className='p-10'>
-        <div className='grid grid-cols-2 gap-5'>
+        <div className='grid grid-cols-1 md:grid-cols-2 gap-5'>
             <div className='p-4 bg-green-50 rounded-xl relative'>
                 <div className='absolute top-0 left-0 w-20 h-10 rounded-br-2xl bg-green-800 z-0 flex items-center justify-center gap-2'>
                     <SiFresh className='w-5 h-5 text-white'/>
