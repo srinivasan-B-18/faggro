@@ -5,9 +5,9 @@ import { motion } from 'framer-motion'
 import img from "@/assets/s-testi.png"
 const WeAreCommitted = () => {
   return (
-    <div className='bg-linear-to-r from-amber-50 to-white py-16 px-4 md:px-10 relative overflow-hidden'>
+    <div className='bg-linear-to-r from-amber-50 to-white pt-16 relative overflow-hidden'>
 
-      <div className='grid grid-cols-1 lg:grid-cols-2 gap-10 items-center max-w-7xl mx-auto'>
+      <div className='grid grid-cols-1 lg:grid-cols-2 gap-10 items-center justify-between'>
         
         <motion.div
           className='flex justify-center'
@@ -18,14 +18,14 @@ const WeAreCommitted = () => {
           <Image
             src={img}
             alt="img"
-            width={600}
-            height={600}
-            className='w-full max-w-[350px] md:max-w-[500px] object-contain'
+            width={900}
+            height={900}
+            className='w-full  object-contain'
           />
         </motion.div>
 
         <motion.div
-          className='flex flex-col gap-6'
+          className='flex flex-col gap-6 p-12'
           initial={{ opacity: 0, x: 200 }}
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 1 }}

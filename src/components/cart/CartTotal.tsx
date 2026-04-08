@@ -42,7 +42,54 @@ const CartTotal = () => {
                             - <IndianRupee size={14}/> {discount}
                         </span>
                     </div>
-
+                    <div className="flex justify-between text-gray-600">
+                        <span className="flex items-center gap-1">
+                             Sub Total
+                        </span>
+                        <span className="flex items-center gap-1">
+                             {discount}
+                        </span>
+                    </div>
+                    <div className="flex justify-between text-gray-600">
+                        <span className="flex items-center gap-1">
+                            Web Portal Charges
+                        </span>
+                        <span className="flex items-center gap-1">
+                            {discount}
+                        </span>
+                    </div>
+                    <div className="flex justify-between text-gray-600">
+                        <span className="flex items-center gap-1">
+                            Transaction fee
+                        </span>
+                        <span className="flex items-center gap-1">
+                            {discount}
+                        </span>
+                    </div>
+                    <div className="flex justify-between text-gray-600">
+                        <span className="flex items-center gap-1">
+                            SGST 9% on Portal Charges
+                        </span>
+                        <span className="flex items-center gap-1">
+                           {discount}
+                        </span>
+                    </div>
+                    <div className="flex justify-between text-gray-600">
+                        <span className="flex items-center gap-1">
+                            CGST 9% on Portal Charges
+                        </span>
+                        <span className="flex items-center gap-1">
+                           {discount}
+                        </span>
+                    </div>
+                    <div className="flex justify-between text-gray-600">
+                        <span className="flex items-center gap-1">
+                            A 5% GST on product quantity of less than 25kgs
+                        </span>
+                        <span className="flex items-center gap-1">
+                           {discount}
+                        </span>
+                    </div>
                 </div>
 
                 <div className="border-t border-dashed"></div>

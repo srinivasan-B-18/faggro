@@ -1,5 +1,5 @@
 "use client"
-import { Menu, Phone, ShoppingBag, X } from 'lucide-react'
+import { Menu, Phone, ShoppingBag, X, User } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import React, { useState } from 'react'
@@ -24,6 +24,7 @@ const Navbar = () => {
             <Link href='/trade'><li className='text-gray-600 hover:text-black transition-all duration-300 cursor-pointer'>Trade</li></Link>
             <Link href='/contact'><li className='text-gray-600 hover:text-black transition-all duration-300 cursor-pointer'><Phone/></li></Link>
             <Link href='/cart'><li className='text-gray-600 hover:text-black transition-all duration-300 cursor-pointer'><ShoppingBag/></li></Link>
+            <Link href='/profile'><li className='text-gray-600 hover:text-black transition-all duration-300 cursor-pointer'><User/></li></Link>
           </ul>
         </div>
 
@@ -54,6 +55,7 @@ const Navbar = () => {
           <Link onClick={() => setOpen(false)} href='/trade'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer'>Trade</li></Link>
           <Link onClick={() => setOpen(false)} href='/contact'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><Phone/> Contact</li></Link>
           <Link onClick={() => setOpen(false)} href='/cart'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><ShoppingBag/> Cart</li></Link>
+           <Link onClick={() => setOpen(false)} href='/profile'><li className='text-gray-700 hover:text-green-600 transition-all duration-300 text-lg font-medium cursor-pointer flex items-center gap-2'><User/> Profile</li></Link>
         </ul>
       </div>
     </div>

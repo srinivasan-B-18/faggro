@@ -1,6 +1,7 @@
 import React from 'react'
 import CartItem from '@/components/cart/CartItem'
 import CartTotal from '@/components/cart/CartTotal'
+import { AddressCard } from '@/components/cart/AddressCrad'
 
 const page = () => {
   return (
@@ -10,8 +11,13 @@ const page = () => {
             <div className='col-span-2'>
                 <CartItem/>
             </div>
-            <div className='col-span-1'>
-                <CartTotal/>
+            <div className='col-span-1 flex flex-col gap-5'>
+              <div>
+                <AddressCard/>
+              </div>
+                <div>
+                  <CartTotal/>
+                </div>
             </div>
         </div>
     </div>
